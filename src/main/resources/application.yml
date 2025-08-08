@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: grpc-chat-server
+
+grpc:
+  server:
+    port: 9090
+
+logging:
+  level:
+    com.example.grpc: INFO
+    net.devh.boot.grpc: DEBUG
